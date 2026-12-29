@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hazte socio | CinaMax</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;700&display=swap">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Cabecera fija con el logotipo y el menú -->
+    <header class="cabecera">
+        <a class="cabecera__logo" href="index.html">
+            <img class="cabecera__icono" src="img/logo.svg" alt="">
+            Cine Farolillo
+        </a>
+        <button class="cabecera__boton" type="button">Menú</button>
+        <nav class="menu" id="menu">
+            <ul class="menu__lista">
+          <li class="menu__item"><a class="menu__enlace" href="./../index.html">Cartelera</a></li>
+          <li class="menu__item"><a class="menu__enlace" href="comida.html">Bar y menús</a></li>
+          <li class="menu__item"><a class="menu__enlace" href="instalaciones.html">Instalaciones</a></li>
+          <li class="menu__item"><a class="menu__enlace menu__enlace--activo" href="cuenta.html">Hazte socio</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="principal">
+        <!-- Portada -->
+        <section class="portada">
+            <h1 class="portada__titulo">Club CinaMax</h1>
+            <p class="portada__texto">Hazte socio y paga menos cada vez que vengas.</p>
+            <div class="portada__luces"></div>
+        </section>
+
+        <section class="seccion">
+            <h2 class="seccion__titulo">Ventajas</h2>
+            <div class="tabla__contenedor">
+                <table class="tabla">
+                    <caption class="tabla__leyenda">Comparativa de ventajas</caption>
+                    <thead><tr><th>Ventaja</th><th>Sin carné</th><th>Socio</th></tr></thead>
+                    <tbody>
+                        <tr><th>Entrada</th><td>8,50 €</td><td>6,00 €</td></tr>
+                        <tr><th>Descuento en el bar</th><td>No</td><td>15 %</td></tr>
+                        <tr><th>Partida gratis el día de tu cumpleaños</th><td>No</td><td>Sí</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <div class="formularios">
+            <!-- Formulario para iniciar sesión -->
+            <form class="formulario formulario--acceso">
+                <h2 class="seccion__titulo">Iniciar sesión</h2>
+                <p class="formulario__campo">
+                    <label class="formulario__etiqueta" for="usuario">Correo electrónico</label>
+                    <input class="formulario__control" id="usuario" name="usuario" type="email">
+                </p>
+                <p class="formulario__campo">
+                    <label class="formulario__etiqueta" for="contrasena">Contraseña</label>
+                    <input class="formulario__control" id="contrasena" name="contrasena" type="password">
+                </p>
+                <button class="boton" type="submit">Entrar</button>
+                <p class="formulario__mensaje"></p>
+            </form>
+
+            <!-- Formulario para darse de alta -->
+            <form class="formulario formulario--alta">
+                <h2 class="seccion__titulo">Crear cuenta</h2>
+                <p class="formulario__campo">
+                    <label class="formulario__etiqueta" for="nombre">Nombre</label>
+                    <input class="formulario__control" id="nombre" name="nombre" type="text">
+                </p>
+                <p class="formulario__campo">
+                    <label class="formulario__etiqueta" for="apellidos">Apellidos</label>
+                    <input class="formulario__control" id="apellidos" name="apellidos" type="text">
+                </p>
+                <p class="formulario__campo">
+                    <label class="formulario__etiqueta" for="correo">Correo electrónico</label>
+                    <input class="formulario__control" id="correo" name="correo" type="email">
+                </p>
+                <p class="formulario__campo">
+                    <label class="formulario__etiqueta" for="telefono">Teléfono</label>
+                    <input class="formulario__control" id="telefono" name="telefono" type="tel">
+                </p>
+                <p class="formulario__campo">
+                    <label class="formulario__etiqueta" for="nacimiento">Fecha de nacimiento</label>
+                    <input class="formulario__control" id="nacimiento" name="nacimiento" type="date">
+                </p>
+                <p class="formulario__campo">
+                    <label class="formulario__etiqueta" for="clave">Contraseña</label>
+                    <input class="formulario__control" id="clave" name="clave" type="password">
+                </p>
+                <p class="formulario__campo">
+                    <label class="formulario__etiqueta" for="clave2">Repite la contraseña</label>
+                    <input class="formulario__control" id="clave2" name="clave2" type="password">
+                </p>
+                <p class="formulario__campo">
+                    <label class="formulario__etiqueta" for="genero">Género de cine favorito</label>
+                    <select class="formulario__control" id="genero" name="genero">
+                        <option value="">Elige uno</option>
+                        <option>Aventura</option>
+                        <option>Animación</option>
+                        <option>Comedia</option>
+                        <option>Ciencia ficción</option>
+                        <option>Terror</option>
+                    </select>
+                </p>
+                <fieldset class="formulario__grupo">
+                    <legend>Tipo de carné</legend>
+                    <label><input type="radio" name="carne" value="joven" required> Joven</label>
+                    <label><input type="radio" name="carne" value="adulto"> Adulto</label>
+                    <label><input type="radio" name="carne" value="familiar"> Familiar</label>
+                </fieldset>
+                <p><label><input type="checkbox" name="condiciones" required> Acepto las condiciones del club</label></p>
+                <button class="boton" type="submit">Hacerme socio</button>
+                <button class="boton boton--secundario" type="reset">Borrar</button>
+                <p class="formulario__mensaje"></p>
+            </form>
+        </div>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="pie">
+        <section class="pie__columna">
+            <h2 class="pie__titulo">CinaMax</h2>
+            <p>Cine, bolos y recreativos en un mismo sitio.</p>
+        </section>
+        <section class="pie__columna">
+            <h2 class="pie__titulo">Horario</h2>
+            <ul class="pie__lista">
+                <li>Lunes a jueves: 16:00 - 00:00</li>
+                <li>Viernes a domingo: 12:00 - 02:00</li>
+            </ul>
+        </section>
+        <section class="pie__columna">
+            <h2 class="pie__titulo">Contacto</h2>
+            <address>Calle del Farol, 12<br>cinamax@gmail.com</address>
+        </section>
+    </footer>
+</body>
+</html>

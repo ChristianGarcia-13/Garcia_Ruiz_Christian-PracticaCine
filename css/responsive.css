@@ -1,0 +1,107 @@
+/* Estilos base: Móviles en vertical (menos de 576px) y estilos compartidos en general */
+.cabecera {
+    background-color: blue;
+    display: flex;
+    flex-direction: column;
+}
+
+.cabecera__marca {
+    background-color: cyan;
+    display: flex;
+    justify-content: space-between;
+}
+
+.cabecera__menu {
+    background-color: beige;
+}
+
+.cabecera__boton {
+    align-self: flex-end;
+}
+
+.cabecera__menu__lista {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    text-align: center;
+}
+
+.menu__enlace {
+    color: inherit;
+    text-decoration: none;
+}
+
+.menu__enlace:hover {
+    color: green;
+    text-decoration: none;
+}
+
+.menu__enlace--activo {
+    color: blue;
+    text-decoration: none;
+}
+
+.principal {
+    flex: 1;
+    background-color: green;
+}
+
+.pie {
+    background-color: red;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    padding: 0.5em;
+}
+
+.pie__columna {
+    width: 100%;
+    text-align: center;
+}
+
+.pie__lista {
+    list-style: none;
+}
+
+/* 1. Móviles en horizontal (Landscape) */
+@media (min-width: 576px) {
+    /* Tus estilos aquí */
+}
+
+/* 2. Tablets */
+@media (min-width: 768px) {
+
+    /* Tus estilos aquí */
+    .cabecera {
+        flex-direction: row;
+    }
+
+    .cabecera__menu {
+        flex: 1;
+    }
+
+    .cabecera__menu__lista {
+        flex-direction: row;
+    }
+
+    .cabecera__boton {
+        display: none;
+    }
+}
+
+/* 3. Portátiles y pantallas pequeñas de escritorio */
+@media (min-width: 992px) {
+
+    /* Tus estilos aquí */
+    .pie {
+        flex-direction: row;
+        justify-content: space-evenly;
+        padding: 1em;
+    }
+}
+
+/* 4. Monitores grandes de escritorio */
+@media (min-width: 1200px) {
+    /* Tus estilos aquí */
+}

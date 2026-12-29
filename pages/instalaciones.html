@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instalaciones | CinaMax</title>
+</head>
+<body>
+    <!-- Cabecera fija con el logotipo y el menú -->
+    <header class="cabecera">
+        <a class="cabecera__logo" href="../index.html">
+            <img class="cabecera__icono" src="" alt="">
+            CinaMax
+        </a>
+        <button class="cabecera__boton" type="button">Menú</button>
+        <nav class="menu" id="menu">
+            <ul class="menu__lista">
+          <li class="menu__item"><a class="menu__enlace" href="../index.html">Cartelera</a></li>
+          <li class="menu__item"><a class="menu__enlace" href="comida.html">Bar y menús</a></li>
+          <li class="menu__item"><a class="menu__enlace menu__enlace--activo" href="instalaciones.html">Instalaciones</a></li>
+          <li class="menu__item"><a class="menu__enlace" href="cuenta.html">Hazte socio</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="principal">
+        <!-- Portada -->
+        <section class="portada">
+            <h1 class="portada__titulo">Instalaciones</h1>
+            <p class="portada__texto">Ven antes de la peli o quédate después.</p>
+            <div class="portada__luces"></div>
+        </section>
+
+        <article class="zona aparece">
+            <img class="zona__imagen" src="img/zonas/salas.svg" alt="Salas de cine">
+            <div class="zona__texto">
+                <h2 class="zona__titulo">Salas de cine</h2>
+                <p>Cuatro salas con butacas reclinables y sonido envolvente.</p>
+                <ul class="zona__lista"><li>220 butacas en total</li><li>Espacios para sillas de ruedas</li></ul>
+            </div>
+        </article>
+        <article class="zona zona--invertida aparece">
+            <img class="zona__imagen" src="" alt="Bolera">
+            <div class="zona__texto">
+                <h2 class="zona__titulo">Bolera</h2>
+                <p>Ocho pistas con marcador automático.</p>
+                <ul class="zona__lista"><li>Zapatos incluidos</li><li>Barreras para los peques</li></ul>
+            </div>
+        </article>
+        <article class="zona aparece">
+            <img class="zona__imagen" src="" alt="Máquinas recreativas">
+            <div class="zona__texto">
+                <h2 class="zona__titulo">Máquinas recreativas</h2>
+                <p>Clásicos, carreras, baile y máquinas de peluches.</p>
+                <ul class="zona__lista"><li>Fichas desde 1 €</li><li>Premios canjeables</li></ul>
+            </div>
+        </article>
+        <article class="zona zona--invertida aparece">
+            <img class="zona__imagen" src="" alt="Billares">
+            <div class="zona__texto">
+                <h2 class="zona__titulo">Billares</h2>
+                <p>Seis mesas en una zona tranquila.</p>
+                <ul class="zona__lista"><li>Tacos y tizas incluidos</li><li>Futbolín y dardos al lado</li></ul>
+            </div>
+        </article>
+
+        <section class="seccion">
+            <h2 class="seccion__titulo">Tarifas</h2>
+            <div class="tabla__contenedor">
+                <table class="tabla">
+                    <caption class="tabla__leyenda">Precios de la zona de ocio</caption>
+                    <thead><tr><th>Actividad</th><th>Lunes a jueves</th><th>Fin de semana</th></tr></thead>
+                    <tbody>
+                        <tr><th>Partida de bolos (persona)</th><td>4,00 €</td><td>5,50 €</td></tr>
+                        <tr><th>Billar (1 hora)</th><td>7,00 €</td><td>9,00 €</td></tr>
+                        <tr><th>10 fichas de recreativas</th><td>8,00 €</td><td>8,00 €</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="pie">
+        <section class="pie__columna">
+            <h2 class="pie__titulo">CinaMax</h2>
+            <p>Cine, bolos y recreativos en un mismo sitio.</p>
+        </section>
+        <section class="pie__columna">
+            <h2 class="pie__titulo">Horario</h2>
+            <ul class="pie__lista">
+                <li>Lunes a jueves: 16:00 - 00:00</li>
+                <li>Viernes a domingo: 12:00 - 02:00</li>
+            </ul>
+        </section>
+        <section class="pie__columna">
+            <h2 class="pie__titulo">Contacto</h2>
+            <address>Calle del Farol, 12<br>cinamax@gmail.com</address>
+        </section>
+    </footer>
+</body>
+</html>

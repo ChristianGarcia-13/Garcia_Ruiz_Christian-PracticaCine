@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartelera | CinaMax</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Cabecera fija con el logotipo y el menú -->
+    <header class="cabecera">
+        <div class="cabecera__marca">
+            <a class="cabecera__logo" href="index.html">
+                <img class="cabecera__icono" src="" alt="">
+                CinaMax
+            </a>
+            <button class="cabecera__boton" type="button">Menú</button>
+        </div>
+        <nav class="cabecera__menu" id="menu">
+            <ul class="cabecera__menu__lista">
+                <li class="cabecera__menu__item"><a class="menu__enlace menu__enlace--activo" href="index.html">Cartelera</a></li>
+                <li class="cabecera__menu__item"><a class="menu__enlace" href="pages/comida.html">Bar y menús</a></li>
+                <li class="cabecera__menu__item"><a class="menu__enlace" href="pages/instalaciones.html">Instalaciones</a></li>
+                <li class="cabecera__menu__item"><a class="menu__enlace" href="pages/cuenta.html">Hazte socio</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="principal">
+        <!-- Portada -->
+        <section class="portada">
+            <h1 class="portada__titulo">En cartelera</h1>
+            <p class="portada__texto">Seis historias, cuatro salas y butacas muy cómodas.</p>
+            <div class="portada__luces"></div>
+        </section>
+
+        <section class="seccion">
+            <!--
+            <h2 class="seccion__titulo">Películas</h2>
+            <div class="filtros">
+                <button class="filtros__boton filtros__boton--activo" type="button" data-filtro="todas">Todas</button>
+                <button class="filtros__boton" type="button" data-filtro="aventura">Aventura</button>
+                <button class="filtros__boton" type="button" data-filtro="animacion">Animación</button>
+                <button class="filtros__boton" type="button" data-filtro="comedia">Comedia</button>
+                <button class="filtros__boton" type="button" data-filtro="ciencia">Ciencia ficción</button>
+                <button class="filtros__boton" type="button" data-filtro="terror">Terror</button>
+            </div>
+            -->
+            <ul class="rejilla">
+                <li class="peli" data-genero="aventura">
+                    <article class="peli__tarjeta">
+                        <span class="peli__edad">+7</span>
+                        <img class="peli__cartel" src="img/peliculas/vengadoress.jpg" alt="Vengadores DoomsDay">
+                        <div class="peli__info">
+                            <h3 class="peli__titulo">VENGADORES: DOOMSDAY</h3>
+                            <p class="peli__datos">Aventura - 118 min</p>
+                            <p>Una farera y su nieto buscan un barco que solo aparece con la marea baja.</p>
+                        </div>
+                    </article>
+                </li>
+                <!--
+                <li class="peli" data-genero="animacion">
+                    <article class="peli__tarjeta">
+                        <span class="peli__edad">TP</span>
+                        <img class="peli__cartel" src="img/peliculas/dune-parte3.jpg" alt="Dune parte 3">
+                        <div class="peli__info">
+                            <h3 class="peli__titulo">DUNE - PARTE TRES</h3>
+                            <p class="peli__datos">Animación - 94 min</p>
+                            <p>Una niña repara un robot jardinero que ha olvidado cómo crecen las plantas.</p>
+                        </div>
+                    </article>
+                </li>
+                <li class="peli" data-genero="terror">
+                    <article class="peli__tarjeta">
+                        <span class="peli__edad">+16</span>
+                        <img class="peli__cartel" src="img/peliculas/jumanjimundoabierto.jpg" alt="Jumanji Mundo abierto">
+                        <div class="peli__info">
+                            <h3 class="peli__titulo">JUMANJI MUNDO ABIERTO</h3>
+                            <p class="peli__datos">Terror - 103 min</p>
+                            <p>Cuatro excursionistas descubren que en ese monte no canta ningún pájaro.</p>
+                        </div>
+                    </article>
+                </li>
+                <li class="peli" data-genero="ciencia">
+                    <article class="peli__tarjeta">
+                        <span class="peli__edad">+12</span>
+                        <img class="peli__cartel" src="img/peliculas/losjuegosdelhambre-cosecha.jpg" alt="Los Juegos del Hambre - Amanecer en la cosecha">
+                        <div class="peli__info">
+                            <h3 class="peli__titulo">LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA</h3>
+                            <p class="peli__datos">Ciencia ficción - 131 min</p>
+                            <p>La tripulación de una estación recibe un mensaje enviado por ella misma.</p>
+                        </div>
+                    </article>
+                </li>
+                <li class="peli" data-genero="comedia">
+                    <article class="peli__tarjeta">
+                        <span class="peli__edad">TP</span>
+                        <img class="peli__cartel" src="img/peliculas/scrooge.jpg" alt="Scrooge y los fantasmas de la navidad">
+                        <div class="peli__info">
+                            <h3 class="peli__titulo">SCROOGE Y LOS FANTASMAS DE LA NAVIDAD</h3>
+                            <p class="peli__datos">Comedia - 99 min</p>
+                            <p>Dos hermanos heredan un restaurante y ninguno sabe freír un huevo.</p>
+                        </div>
+                    </article>
+                </li>
+                <li class="peli" data-genero="aventura">
+                    <article class="peli__tarjeta">
+                        <span class="peli__edad">+12</span>
+                        <img class="peli__cartel" src="img/peliculas/desmadreenlagranja.jpg" alt="Desmadre en la granja">
+                        <div class="peli__info">
+                            <h3 class="peli__titulo">DESMADRE EN LA GRANJA</h3>
+                            <p class="peli__datos">Aventura - 110 min</p>
+                            <p>Una mensajera cruza la ciudad por los tejados para entregar una carta.</p>
+                        </div>
+                    </article>
+                </li>-->
+            </ul>
+        </section>
+
+        <section class="seccion">
+            <h2 class="seccion__titulo">Sesiones de hoy</h2>
+            <div class="tabla__contenedor">
+                <table class="tabla">
+                    <caption class="tabla__leyenda">Horarios por película y sala</caption>
+                    <thead>
+                        <tr><th>Película</th><th>Sala</th><th>Tarde</th><th>Noche</th><th>Golfa</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><th>VENGADORES: DOOMSDAY</th><td>Sala 1</td><td>17:00</td><td>19:30</td><td>22:15</td></tr>
+                        <tr><th>DUNE - PARTE TRES</th><td>Sala 2</td><td>16:30</td><td>18:30</td><td>—</td></tr>
+                        <tr><th>JUMANJI MUNDO ABIERTO</th><td>Sala 3</td><td>—</td><td>20:30</td><td>23:00</td></tr>
+                        <tr><th>LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA</th><td>Sala 4</td><td>17:15</td><td>20:00</td><td>22:45</td></tr>
+                        <tr><th>SCROOGE Y LOS FANTASMAS DE LA NAVIDAD</th><td>Sala 2</td><td>16:45</td><td>19:00</td><td>21:15</td></tr>
+                        <tr><th>DESMADRE EN LA GRANJA</th><td>Sala 3</td><td>18:00</td><td>—</td><td>22:00</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="pie">
+        <section class="pie__columna">
+            <h2 class="pie__titulo">CinaMax</h2>
+            <p>Cine, bolos y recreativos en un mismo sitio.</p>
+        </section>
+        <section class="pie__columna">
+            <h2 class="pie__titulo">Horario</h2>
+            <ul class="pie__lista">
+                <li>Lunes a jueves: 16:00 - 00:00</li>
+                <li>Viernes a domingo: 12:00 - 02:00</li>
+            </ul>
+        </section>
+        <section class="pie__columna">
+            <h2 class="pie__titulo">Contacto</h2>
+            <address>Calle Rueda, 12<br>cinamax@gmail.com</address>
+        </section>
+    </footer>
+
+</body>
+</html>

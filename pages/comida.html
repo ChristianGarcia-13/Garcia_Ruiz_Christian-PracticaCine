@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bar y menús | CinaMax</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Cabecera fija con el logotipo y el menú -->
+    <header class="cabecera">
+        <a class="cabecera__logo" href="index.html">
+            <img class="cabecera__icono" src="" alt="">
+            CinaMax
+        </a>
+        <button class="cabecera__boton" type="button">Menú</button>
+        <nav class="menu" id="menu">
+            <ul class="menu__lista">
+          <li class="menu__item"><a class="menu__enlace" href="./../index.html">Cartelera</a></li>
+          <li class="menu__item"><a class="menu__enlace menu__enlace--activo" href="comida.html">Bar y menús</a></li>
+          <li class="menu__item"><a class="menu__enlace" href="instalaciones.html">Instalaciones</a></li>
+          <li class="menu__item"><a class="menu__enlace" href="cuenta.html">Hazte socio</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="principal">
+        <!-- Portada -->
+        <section class="portada">
+            <h1 class="portada__titulo">El bar del cine</h1>
+            <p class="portada__texto">Palomitas recién hechas y refrescos bien fríos.</p>
+            <div class="portada__luces"></div>
+        </section>
+
+        <section class="seccion">
+            <h2 class="seccion__titulo">Menús</h2>
+            <ul class="rejilla">
+                <li class="menu-bar">
+                    <img class="menu-bar__imagen" src="" alt="Menú Pareja">
+                    <h3 class="menu-bar__titulo">Menú Pareja</h3>
+                    <p>1 cubo grande de palomitas y 2 refrescos de cola</p>
+                    <p class="menu-bar__precio">11,50 €</p>
+                    <button class="boton menu-bar__boton" type="button" data-nombre="Menú Pareja" data-precio="11.5">Añadir</button>
+                </li>
+                <li class="menu-bar">
+                    <img class="menu-bar__imagen" src="" alt="Menú Peque">
+                    <h3 class="menu-bar__titulo">Menú Peque</h3>
+                    <p>Palomitas pequeñas, zumo y chuches</p>
+                    <p class="menu-bar__precio">6,00 €</p>
+                    <button class="boton menu-bar__boton" type="button" data-nombre="Menú Peque" data-precio="6.0">Añadir</button>
+                </li>
+                <li class="menu-bar">
+                    <img class="menu-bar__imagen" src="" alt="Menú Nachos">
+                    <h3 class="menu-bar__titulo">Menú Nachos</h3>
+                    <p>Nachos con queso y 1 refresco</p>
+                    <p class="menu-bar__precio">7,50 €</p>
+                    <button class="boton menu-bar__boton" type="button" data-nombre="Menú Nachos" data-precio="7.5">Añadir</button>
+                </li>
+                <li class="menu-bar">
+                    <img class="menu-bar__imagen" src="" alt="Menú Perrito">
+                    <h3 class="menu-bar__titulo">Menú Perrito</h3>
+                    <p>Perrito caliente, patatas y 1 refresco</p>
+                    <p class="menu-bar__precio">8,00 €</p>
+                    <button class="boton menu-bar__boton" type="button" data-nombre="Menú Perrito" data-precio="8.0">Añadir</button>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Resumen del pedido: se actualiza con JavaScript -->
+        <aside class="pedido">
+            <h2 class="pedido__titulo">Tu pedido</h2>
+            <ul class="pedido__lista"></ul>
+            <p class="pedido__total">Total: <span class="pedido__cifra">0,00</span> €</p>
+            <button class="boton boton--secundario pedido__vaciar" type="button">Vaciar</button>
+        </aside>
+
+        <section class="seccion">
+            <h2 class="seccion__titulo">Productos sueltos</h2>
+            <div class="tabla__contenedor">
+                <table class="tabla">
+                    <caption class="tabla__leyenda">Precios por tamaño</caption>
+                    <thead><tr><th>Producto</th><th>Pequeño</th><th>Mediano</th><th>Grande</th></tr></thead>
+                    <tbody>
+                        <tr><th>Palomitas</th><td>3,00 €</td><td>4,00 €</td><td>5,00 €</td></tr>
+                        <tr><th>Refresco de cola</th><td>2,20 €</td><td>2,80 €</td><td>3,40 €</td></tr>
+                        <tr><th>Agua</th><td>1,50 €</td><td>2,00 €</td><td>2,50 €</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="pie">
+        <section class="pie__columna">
+            <h2 class="pie__titulo">CinaMax</h2>
+            <p>Cine, bolos y recreativos en un mismo sitio.</p>
+        </section>
+        <section class="pie__columna">
+            <h2 class="pie__titulo">Horario</h2>
+            <ul class="pie__lista">
+                <li>Lunes a jueves: 16:00 - 00:00</li>
+                <li>Viernes a domingo: 12:00 - 02:00</li>
+            </ul>
+        </section>
+        <section class="pie__columna">
+            <h2 class="pie__titulo">Contacto</h2>
+            <address>Calle del Farol, 12<br>cinamax@gmail.com</address>
+        </section>
+    </footer>
+</body>
+</html>
