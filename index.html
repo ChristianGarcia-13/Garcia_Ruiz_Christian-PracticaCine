@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cartelera | CinaMax</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/estilos.css">
     <link rel="stylesheet" href="css/responsive.css">
 </head>
@@ -12,12 +15,14 @@
     <header class="cabecera">
         <div class="cabecera__marca">
             <a class="cabecera__logo" href="index.html">
-                <img class="cabecera__icono" src="" alt="">
-                CinaMax
+                <img class="cabecera__logo__icono" src="img/cabecera/logo.jpg" alt="Logo Cine">
+                <p class="cabecera__logo__texto">CinaMax</p>
             </a>
-            <button class="cabecera__boton" type="button">Menú</button>
+            <button class="cabecera__boton" type="button">
+                <img class="cabecera__boton__img" src="img/cabecera/menu.png" alt="Menu">
+            </button>
         </div>
-        <nav class="cabecera__menu" id="menu">
+        <nav class="cabecera__menu oculto" id="menu">
             <ul class="cabecera__menu__lista">
                 <li class="cabecera__menu__item"><a class="menu__enlace menu__enlace--activo" href="index.html">Cartelera</a></li>
                 <li class="cabecera__menu__item"><a class="menu__enlace" href="pages/comida.html">Bar y menús</a></li>
@@ -37,8 +42,9 @@
         </section>
 
         <section class="seccion">
-            <!--
+
             <h2 class="seccion__titulo">Películas</h2>
+
             <div class="filtros">
                 <button class="filtros__boton filtros__boton--activo" type="button" data-filtro="todas">Todas</button>
                 <button class="filtros__boton" type="button" data-filtro="aventura">Aventura</button>
@@ -47,12 +53,12 @@
                 <button class="filtros__boton" type="button" data-filtro="ciencia">Ciencia ficción</button>
                 <button class="filtros__boton" type="button" data-filtro="terror">Terror</button>
             </div>
-            -->
+
             <ul class="rejilla">
                 <li class="peli" data-genero="aventura">
                     <article class="peli__tarjeta">
                         <span class="peli__edad">+7</span>
-                        <img class="peli__cartel" src="img/peliculas/vengadoress.jpg" alt="Vengadores DoomsDay">
+                        <img class="peli__cartel" src="img/peliculas/vengadores.jpg" alt="Vengadores DoomsDay">
                         <div class="peli__info">
                             <h3 class="peli__titulo">VENGADORES: DOOMSDAY</h3>
                             <p class="peli__datos">Aventura - 118 min</p>
@@ -60,7 +66,7 @@
                         </div>
                     </article>
                 </li>
-                <!--
+
                 <li class="peli" data-genero="animacion">
                     <article class="peli__tarjeta">
                         <span class="peli__edad">TP</span>
@@ -115,7 +121,7 @@
                             <p>Una mensajera cruza la ciudad por los tejados para entregar una carta.</p>
                         </div>
                     </article>
-                </li>-->
+                </li>
             </ul>
         </section>
 
@@ -159,5 +165,7 @@
         </section>
     </footer>
 
+    <script src="js/general.js"></script>
+    <script src="js/index.js"></script>
 </body>
 </html>

@@ -1,16 +1,318 @@
+:root {
+  --color-fondo: #14161f;
+  --color-tarjeta: #1f2330;
+  --color-borde: #343a4d;
+  --color-texto: #f4f1ea;
+  --color-texto-suave: #b4b8c7;
+  --color-acento: #ffc145;
+  --color-sobre-acento: #1b1506;
+  --radio: 10px;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
-html, body {
+html,
+body {
   width: 100%;
-  height: 100dvh; /* Se adapta dinámicamente a barras de navegación móviles */
+  height: 100dvh;
+  /* Se adapta dinámicamente a barras de navegación móviles */
 }
 
 body {
-    display: flex;
-    flex-direction: column;
+  display: flex;
+  flex-direction: column;
+  font-family: "Nunito", sans-serif;
 }
 
+.cabecera__logo__icono {
+  width: 6em;
+  height: 6em;
+}
+
+.cabecera__logo__texto {
+  font-size: 2em;
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+  color: var(--color-acento);
+  padding: 0.5em;
+}
+
+.cabecera__boton {
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+.cabecera__boton__img {
+  width: 2em;
+  height: 2em;
+}
+
+.cabecera__logo {
+  display: flex;
+  flex-direction: row;
+  flex: 1;
+  color: inherit;
+  text-decoration: none;
+}
+
+.oculto {
+  display: none;
+}
+
+.cabecera__menu__item {
+  border: solid 3px var(--color-texto);
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  padding: 0.5em;
+  border-radius: 0.3em;
+  font-size: 1.25em;
+  text-transform: uppercase;
+}
+
+/* ---------- Portada ---------- */
+
+.portada {
+  padding: 1.25rem 0;
+  background: linear-gradient(#262b3d, var(--color-fondo));
+  color: var(--color-texto);
+  line-height: 1.5;
+  text-align: center;
+}
+
+.portada__titulo {
+  margin: 0 0 0.75rem;
+  font-size: 2.5rem;
+  line-height: 1.05;
+}
+
+.portada__texto {
+  max-width: 38rem;
+  margin: 0 auto;
+  color: var(--color-texto-suave);
+  font-size: 1.3rem;
+}
+
+/* Fila de bombillas, como la marquesina de un cine */
+.portada__luces {
+  max-width: 1200px;
+  height: 32px;
+  margin: 2rem auto;
+  background: radial-gradient(circle, var(--color-acento) 0 4px, rgb(255 193 69 / 0.25) 5px, transparent 12px) 0 0 / 32px 32px round;
+  animation: luces 1s ease-in-out infinite alternate;
+}
+
+@keyframes luces {
+  from {
+    opacity: 0.15;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* ---------- Sección ---------- */
+.seccion {
+  padding: 3rem max(1.25rem, calc((100% - 1200px) / 2));
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  line-height: 1.5;
+}
+
+.seccion__titulo {
+  margin: 0 0 1.25rem;
+  font-size: 1.75rem;
+  line-height: 1.15;
+}
+
+/* ---------- Filtros ---------- */
+
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 2rem;
+}
+
+.filtros__boton {
+  min-height: 44px;
+  padding: 0.5rem 1.1rem;
+  border: 1px solid var(--color-borde);
+  border-radius: 999px;
+  background-color: transparent;
+  color: var(--color-texto);
+  font: inherit;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.filtros__boton:hover {
+  border-color: var(--color-acento);
+  color: var(--color-acento);
+}
+
+.filtros__boton:focus-visible {
+  outline: 3px solid var(--color-acento);
+  outline-offset: 3px;
+}
+
+.filtros__boton--activo,
+.filtros__boton--activo:hover {
+  border-color: var(--color-acento);
+  background-color: var(--color-acento);
+  color: var(--color-sobre-acento);
+  font-weight: 600;
+}
+
+/* ---------- Rejilla ---------- */
+
+.rejilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+  gap: 1.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* ---------- Tarjeta de película ---------- */
+
+/* Para ocultar películas al filtrar con JavaScript */
+.peli[hidden] {
+  display: none;
+}
+
+.peli__tarjeta {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  /* todas las de una fila, igual de altas */
+  overflow: hidden;
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+  background-color: var(--color-tarjeta);
+  transition: transform 0.25s, border-color 0.25s;
+}
+
+.peli__tarjeta:hover {
+  transform: translateY(-5px);
+  border-color: var(--color-acento);
+}
+
+.peli__edad {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  z-index: 1;
+  min-width: 2.75rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+  background-color: var(--color-acento);
+  color: var(--color-sobre-acento);
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.peli__cartel {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 3;
+  /* proporción de un cartel de cine */
+  object-fit: cover;
+  background-color: var(--color-borde);
+}
+
+.peli__info {
+  padding: 1.1rem 1.2rem 1.35rem;
+}
+
+.peli__info p {
+  margin: 0;
+  color: var(--color-texto-suave);
+  font-size: 0.95rem;
+}
+
+.peli__titulo {
+  margin: 0 0 0.35rem;
+  font-size: 1.1rem;
+  line-height: 1.3;
+  overflow-wrap: break-word;
+}
+
+.peli__info .peli__datos {
+  margin-bottom: 0.7rem;
+  color: var(--color-acento);
+  font-size: 0.875rem;
+}
+
+/* ---------- Tabla de sesiones ---------- */
+
+.tabla__contenedor {
+  overflow-x: auto;
+  /* en pantallas estrechas se desplaza la tabla, no la página */
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+  background-color: var(--color-tarjeta);
+}
+
+.tabla {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabla__leyenda {
+  padding: 1rem 1.2rem;
+  color: var(--color-texto-suave);
+  font-size: 0.95rem;
+  text-align: left;
+}
+
+.tabla th,
+.tabla td {
+  padding: 0.9rem 1.2rem;
+  border-top: 1px solid var(--color-borde);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.tabla thead th {
+  background-color: var(--color-fondo);
+  color: var(--color-acento);
+  font-size: 0.9rem;
+}
+
+/* Primera columna: fija al desplazar la tabla en horizontal */
+.tabla th:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  text-align: left;
+  white-space: normal;
+}
+
+.tabla tbody th {
+  background-color: var(--color-tarjeta);
+  font-size: 0.95rem;
+  line-height: 1.35;
+}
+
+.tabla tbody td:nth-child(2) {
+  color: var(--color-texto-suave);
+}
+
+.tabla tbody tr:hover>* {
+  background-color: #2a3042;
+}
